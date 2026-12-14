@@ -14,7 +14,6 @@ class Queue:
             print(f'Top element in the queue : {self.li[0]}')
         else:
             print('Queue is Empty')
-
     def show(self):
         if self.li:
             for i in range(-1,-(len(self.li)+1),-1):
@@ -27,8 +26,6 @@ class Queue:
             print(f"No Of Elememnts in the Que : {len(self.li)}")
         else:
             print(f'Queue is Empty')
-
-
 queue = Queue()
 while True:
     try:
