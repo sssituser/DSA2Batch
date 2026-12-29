@@ -4,7 +4,6 @@ class Node:
         self.data = data
         self.next = None
 
-
 class LinkedList:
     def __init__(self):
         self.head = None
@@ -16,6 +15,7 @@ class LinkedList:
             return
         temp = self.head
         while temp.next:
+            print(temp.next,temp.data)
             temp = temp.next
         temp.next = new_node
   
